@@ -1,11 +1,11 @@
 cask "skip" do
   os macos: "macos", linux: "linux"
 
-  version "1.9.24"
-  sha256 arm:          "a58b3c97e6f952b35ee3316d6f0c9e8d4253e1ad646ca635d3fba7b65b95e83f",
-         x86_64:       "a58b3c97e6f952b35ee3316d6f0c9e8d4253e1ad646ca635d3fba7b65b95e83f",
-         arm64_linux:  "e40e1fb3bbfdfa333213ca5327bc10679f7313d0243d66e4373c29063821cda3",
-         x86_64_linux: "e40e1fb3bbfdfa333213ca5327bc10679f7313d0243d66e4373c29063821cda3"
+  version "1.9.25"
+  sha256 arm:          "14b12aecaa87f6ea47cd8e66601a73310b834839fb57e9ae075ccef347ac17aa",
+         x86_64:       "14b12aecaa87f6ea47cd8e66601a73310b834839fb57e9ae075ccef347ac17aa",
+         arm64_linux:  "4527f75882f238ea30670a120a8b993423a20b3c9b15a05b6d01e87cbac6a683",
+         x86_64_linux: "4527f75882f238ea30670a120a8b993423a20b3c9b15a05b6d01e87cbac6a683"
 
   url "https://github.com/skiptools/skip/releases/download/#{version}/skip-#{os}.zip"
   name "Skip"
